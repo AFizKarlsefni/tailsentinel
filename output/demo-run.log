@@ -1,0 +1,37 @@
+=== TailSentinel cycle @ 2026-12-02T03:47:49.385213+00:00 (LIVE) ===
+CoinGecko: fetched 100 Solana-ecosystem market rows (key: none — public rate limits)
+Scored 65 tokens (stablecoins/wrapped excluded); watchlist = top 25 by momentum
+Cross-checking top movers on Solana mainnet...
+  cross-check STRK: Solana-side supply differs from CoinGecko's global circulating supply (multi-chain token on 3 chains) — expected; the Solana mint supply itself is confirmed live on-chain
+  cross-check ZEC: VERIFIED on-chain
+  cross-check FLUID: Solana-side supply differs from CoinGecko's global circulating supply (multi-chain token on 6 chains) — expected; the Solana mint supply itself is confirmed live on-chain
+
+SYM                 PRICE      24H    MOM   RISK  VERDICT
+USELESS         $0.089508    +1.2%   70.0   33.3  BREAKOUT WATCH
+PUMP            $0.002873    -4.1%   60.7   26.4  MONITOR
+WIF             $0.135523    -4.4%   60.5   37.6  MONITOR
+AAVE               $96.45    -1.3%   59.6   26.9  QUIET ACCUMULATION
+ENA             $0.104657    -4.4%   59.4   31.6  MONITOR
+CHZ             $0.008765    -1.5%   59.3   33.3  QUIET ACCUMULATION
+PENGU           $0.004403    -4.0%   58.5   31.0  MONITOR
+BONK            $0.000002    -4.2%   58.3   37.4  MONITOR
+ZEC               $795.47    -6.5%   57.5   31.6  MONITOR
+NVDAX             $153.24    -0.3%   57.3   25.7  QUIET ACCUMULATION
+INJ                 $5.97    -4.0%   57.1   31.0  MONITOR
+TRUMP           $0.810947    +1.5%   56.8   36.3  MONITOR
+RAY                 $1.32    -1.8%   56.4   27.7  QUIET ACCUMULATION
+CAKE                $1.56    -1.5%   56.1   27.3  QUIET ACCUMULATION
+PYTH            $0.049046    +1.4%   55.0   27.2  QUIET ACCUMULATION
+JUP             $0.237563    -4.3%   54.4   31.4  MONITOR
+PAXG            $3,572.94    -1.4%   54.2   12.9  QUIET ACCUMULATION
+SOL                $72.23    -2.2%   53.8   25.9  QUIET ACCUMULATION
+SOON            $0.263853    -0.3%   53.7   31.5  QUIET ACCUMULATION
+MET             $0.174081    -2.4%   53.7   32.1  MONITOR
+JTO             $0.228913    -6.1%   53.2   40.1  MONITOR
+VIRTUAL         $0.353322    -4.1%   52.7   31.2  MONITOR
+CARDS           $0.167634    +1.8%   51.7   33.6  MONITOR
+MSTRX              $83.32    -1.6%   51.3   33.0  QUIET ACCUMULATION
+GRASS           $0.367887    -3.3%   51.2   29.9  MONITOR
+
+11 alert(s) this cycle.
+Report written: /home/hatch/workspace/longtail-agent/output/report-20261202-034749.md
